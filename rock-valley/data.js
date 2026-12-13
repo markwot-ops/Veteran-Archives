@@ -20,7 +20,7 @@ window.VA = {
    "branchLabel": "",
    "lat": 42.20598,
    "lng": -72.6803,
-   "photo": "/Veteran-Archives/photos/rock-valley/how.jpg",
+   "photo": "../photos/rock-valley/how.jpg",
    "narrative": "In the crucible of 1777, as the Revolutionary War tore through the colonies, Ichabod How answered the call to arms. On May 10, he marched into the northern wilderness with Captain Salmon White's company, destined for the high-stakes defense of Fort Ticonderoga. He endured two months of grueling campaign duty before facing a punishing, 100-mile trek back home on foot. Today, a weathered government marker in Holyoke's Rock Valley Cemetery stands — 8th Row from Rock Valley Road, Marker #2 — as a silent testament to his Continental Line service. Yet history clouds his legacy; local archives hint at a son of the same name buried nearby.",
    "sourceNote": "Service record, from Wyatt E. Harper, The Story of Holyoke (published for the centennial of the City of Holyoke, 1973)",
    "badges": [],
@@ -36,10 +36,10 @@ window.VA = {
    "branchLabel": "",
    "lat": 42.2059,
    "lng": -72.68019,
-   "photo": "/Veteran-Archives/photos/rock-valley/ludington.jpg",
+   "photo": "../photos/rock-valley/ludington.jpg",
    "extraPhotos": [
     {
-     "src": "/Veteran-Archives/photos/rock-valley/ludington_plaque.jpg",
+     "src": "../photos/rock-valley/ludington_plaque.jpg",
      "caption": "Commemorative granite marker (erected by a descendant)"
     }
    ],
@@ -58,7 +58,7 @@ window.VA = {
    "branchLabel": "",
    "lat": 42.20582,
    "lng": -72.6803,
-   "photo": "/Veteran-Archives/photos/rock-valley/perkins.jpg",
+   "photo": "../photos/rock-valley/perkins.jpg",
    "narrative": "In the crisp autumn of 1780, as frontier tensions flared, Elisha Perkins answered a sudden call to defend the northern borders. Entering the service on October 14 with Captain Ezra Whittlesey's 3rd Berkshire regiment, he marched out to meet a looming threat. Just four days later, the alarm proved false, and he returned to his civilian life—his entire war compressed into ninety-six hours of vital vigilance. His exact grave site remains unsurveyed and provisionally mapped.",
    "sourceNote": "Service record, from Wyatt E. Harper, The Story of Holyoke (published for the centennial of the City of Holyoke, 1973)",
    "badges": [],
@@ -74,7 +74,7 @@ window.VA = {
    "branchLabel": "",
    "lat": 42.2059,
    "lng": -72.68041,
-   "photo": "/Veteran-Archives/photos/rock-valley/wood.jpg",
+   "photo": "../photos/rock-valley/wood.jpg",
    "narrative": "In the high-stakes autumn of 1777, David Wood stepped into the central current of American history. Enlisting on September 24 in Captain Jesse Shaw's company, his unit was detached from Colonel Charles Pynchon's regiment and ordered to reinforce General Gates's Northern Army as the monumental clash at Saratoga reached its peak. Wood gave thirty-two days of breathless service to the exact month that decided the war, capped by a grueling 140-mile march back home on foot. Decades later in 1827, he was recorded living on Lower Westfield Road, and today a government marker in Holyoke's Rock Valley Cemetery honors his crucial contribution. Yet history clouds his legacy; local archives hint at enduring mysteries. A bronze tablet presented by the Daughters of the American Revolution directly contradicts his government stone, leaving historians with an unreconciled battle over his birth and death years. Because his original marker was removed and his precise gravesite remains unlocated, a provisional marker honors him.",
    "sourceNote": "Service record, from Wyatt E. Harper, The Story of Holyoke (published for the centennial of the City of Holyoke, 1973)",
    "badges": [],

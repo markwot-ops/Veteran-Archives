@@ -71,6 +71,7 @@ I once shipped a **blank archive to all six sites** because I checked that the J
 - **Never publish a living person's address or children's names.** Harper prints them; we don't.
 - Field is `"story"` on the maps, `"narrative"` in the Queue. Not `"bio"`.
 - Primary photo must be the military-issued gravestone where one exists.
+- Photo and link paths in data.js are RELATIVE, e.g. `../photos/forestdale/name.jpg` or `../stories/name.html`. Never start a path with `/Veteran-Archives/` or `https://markwot-ops.github.io/Veteran-Archives/`: those break once the site runs at veteranarchives.org.
 - **Contact close verbatim, not italicised, on every entry:**
   > If you have further information about this veteran, please contact the City of Holyoke Veterans
   > Graves Officer at (413) 322-5630 at 310 Appleton Street, 1st Floor, Holyoke, MA 01040.
