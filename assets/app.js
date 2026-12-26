@@ -392,6 +392,16 @@ function vetCheck(v){
 }
 
 
+// --- pencil mark: this record still needs a narrative, a landing photo, or both ---
+function needsMark(v){
+  var need = [];
+  if (!(v.narrative||'').trim() || /(narrative|research) pending/i.test(v.sourceNote||'')) need.push('narrative');
+  if (!v.photo) need.push('photo');
+  if (!need.length) return '';
+  var t = 'Needs ' + need.join(' and ');
+  return '<span class="v-need" title="'+t+'" aria-label="'+t+'" style="margin-left:8px">\u270e</span>';
+}
+
 function sortedList() {
   if (!SORTED) SORTED = veterans.map((v,i)=>({v,i})).sort((a,b)=>
     sortKey(a.v.name).localeCompare(sortKey(b.v.name)) || a.v.name.localeCompare(b.v.name));
@@ -404,7 +414,7 @@ function makeRow(v, idx) {
   el.className = 'vet-item' + (idx===activeIdx?' active':'') + (queued?' queued':'');
   el.dataset.i = idx;
   const q = queued ? `<div class="v-badge-q">\u25d4 queue</div>` : '';
-  el.innerHTML = `<div class="v-sym" style="color:${eraColor(v.era)}">${branchSym(v.branch)}</div><div style="flex:1;min-width:0"><div class="v-name">${titleName(v.name)}${vetCheck(v)}</div><div class="v-era">${eraLabel(v.era)}${vetRibbons(v)}</div></div>${q}`;
+  el.innerHTML = `<div class="v-sym" style="color:${eraColor(v.era)}">${branchSym(v.branch)}</div><div style="flex:1;min-width:0"><div class="v-name">${titleName(v.name)}${needsMark(v)}${vetCheck(v)}</div><div class="v-era">${eraLabel(v.era)}${vetRibbons(v)}</div></div>${q}`;
   el.dataset.idx = idx;
   return el;
 }
